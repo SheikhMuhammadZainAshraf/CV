@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html>
+
+    
+<head>
+    <title>CV</title>
+    <style>
+        cv-table {
+    width: 100%;
+    border-collapse: collapse; /* Removes double lines */
+    font-family: Arial, sans-serif;
+    margin-top: 20px;
+    font-size: large;
+  }
+
+    .cv-table thead {
+    background-color: #333;
+    color: white;
+  }
+
+    .cv-table th, .cv-table td {
+    padding: 12px;
+    text-align: left;
+    border-bottom: 1px solid #ddd;
+  }
+
+  .cv {
+    width: 70%;          /* CV width */
+    margin: 0 auto;      /* equal left & right space */
+    padding: 20px;
+    border: 1px solid black; /* optional, looks neat */
+
+    }2
+
+    </style>
+    
+</head>
+
+
+
+<body>
+    <div class="cv">
+    <h1 style="text-align: center; font-size: 48px; margin-bottom: 0%;">Muhammad Zain Sheikh</h1>
+    <h3 style="text-align: center; margin-top: 0%;">sheikhmuhamadzain@gmail.com</h3>
+    <h1 style="margin-bottom: 0%;">Summary</h1>
+    <p style="font-size: large;">
+        Detail-oriented aspiring professional with a strong academic background in Science       and       agrowing passion for web development. <br>
+        Proven ability to achieve high academic standards and eager to apply technical skills in a professional environment.
+    </p>
+
+    <h1>Education</h1>
+
+    <table class="cv-table">
+
+        <tr>
+            <th>Level</th>
+            <th>Marks</th>
+            <th>Institute</th>
+        </tr>
+
+        <tr>
+            <td>Matric</td>
+            <td>954/1100</td>
+            <td>Govt. School</td>
+        </tr>
+
+        <tr>
+            <td>Inter</td>
+            <td>952/1200</td>
+            <td>Punjab College</td>
+        </tr>
+
+        <tr>
+            <td>BSCS(continue)</td>
+            <td>3.2(3rd sem)</td>
+            <td>RIU</td>
+        </tr>
+
+    </table>
+
+    <h1><b>Skills</b></h1>
+    <p style="font-size: larger;"><b><u>Professional Skills:</u></b> Html, CSS, MS office, C++, Java, OOP, SQL, MongoDB</p>
+    <p style="font-size: larger;"><b><u>Soft  Skills:</u></b> Time Management, Communication, Problem Solving.</p>
+    <p style="font-size: larger;"><b><u>Professional Skills:</u></b> Html, CSS, MS office, C++, Java, OOP, SQL, MongoDB</p>
+
+    <h1>Projects</h1>
+    <ul style="font-size:22px;">
+        <li>Online Grocery Store System - Java OOP</li>
+        <li>Cinema Ticket Management System - SQL DataBase</li>
+    </ul>
+
+    <br><br>
+    <h1 style="text-align: center;"><u>Client Form</u></h1>
+    <h2>Basic Information</h2>
+
+    <form class="cf">
+        <label for="fname">First Name</label>
+        <input type="text" id="fname" name="fname">
+
+        <label for="flast">Last Name</label>
+        <input type="text" id="flast" ><br><br>
+
+        <label for="email">Email    </label>
+        <input type="email" id="email">
+
+        <label for="phoneNo">Phone No. </label>
+        <input type="number" id="phoneNo">
+
+        <h2>Service Details</h2>
+        <p>Please select the Service you want: </p>
+
+        <input type="radio" id="Website">
+        <label for="Website">Website</label><br>
+
+        <input type="radio" id="graphic">
+        <label for="graphic">Graphic Designing</label><br>
+
+        <input type="radio" id="Software">
+        <label for="Software">Software</label><br>
+
+        <input type="radio" id="assignment">
+        <label for="assignment">Assignment</label><br>
+
+        <input type="radio" id="other">
+        <label for="other">Other</label><br><br>
+
+        <label for="pt">Project Title</label>
+        <input type="text" id="pt">
+
+        <label for="pd">Project Description</label>
+        <input type="text">
+
+        <h2>Timeline and Budget</h2>
+        <label for="Expected Start Date">Expected Start Date</label>
+        <input type="datetime-local"><br><br>
+
+        <label for="Deadline">Deadline</label>
+        <input type="datetime-local"><br><br>
+
+        <label for="Budget">Budget</label>
+        <input type="number">
+
+        <h2>File Upload</h2>
+        <p>Upload refernce document</p>
+        <input type="file">
+
+        <h2>Priority and Agreement</h2>
+        <label for="Priority">Priority</label>
+        <input type="range" min="Low" max="High"><br><br>
+
+        <label for="correct"><u>I confirm the above information is correct</u></label>
+        <input type="checkbox"><br><br>
+
+        <label  style="font-size: large;" for="sumbit">Submit Form</label>
+        <input type="button" value="Submit">
+
+
+
+        
+    </form>
+
+    </div>
+</body>
+</html>
